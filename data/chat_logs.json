@@ -1,0 +1,29 @@
+[
+  {
+    "id": "log_0001",
+    "timestamp": "2026-03-13 14:08:17",
+    "user_message": "转人工",
+    "bot_response": "抱歉，我没听懂。您可以问：航线、预订、退款、紧急等。",
+    "response_time_ms": 0,
+    "transferred": false,
+    "resolved": false
+  },
+  {
+    "id": "log_0002",
+    "timestamp": "2026-03-14 03:41:50",
+    "user_message": "????",
+    "bot_response": "您好！我是邮轮AI智能客服助手。我可以帮您查询航线信息、预订指导、政策条款等。如需转接人工客服，请告诉我。",
+    "response_time_ms": 40,
+    "transferred": false,
+    "resolved": true
+  },
+  {
+    "id": "log_0003",
+    "timestamp": "2026-03-14 03:42:03",
+    "user_message": "????",
+    "bot_response": "您好！我是邮轮AI智能客服助手。我可以帮您查询航线信息、预订指导、政策条款等。如需转接人工客服，请告诉我。",
+    "response_time_ms": 40,
+    "transferred": false,
+    "resolved": true
+  }
+]

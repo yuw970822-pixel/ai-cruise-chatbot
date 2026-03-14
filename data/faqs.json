@@ -1,0 +1,26 @@
+[
+  {
+    "id": "faq_001",
+    "category": "预订",
+    "question": "如何预订邮轮？",
+    "answer": "您可以通过官方网站或APP预订。",
+    "keywords": ["预订", "订票", "抢票"],
+    "last_update": "2026-03-13"
+  },
+  {
+    "id": "faq_002",
+    "category": "服务",
+    "question": "邮轮上有WiFi吗？",
+    "answer": "是的，邮轮提供付费WiFi服务。",
+    "keywords": ["WiFi", "网络"],
+    "last_update": "2026-03-13"
+  },
+  {
+    "id": "faq_003",
+    "category": "行李",
+    "question": "行李怎么处理？",
+    "answer": "请在登船前将行李交给港口工作人员。",
+    "keywords": ["行李", "托运"],
+    "last_update": "2026-03-13"
+  }
+]

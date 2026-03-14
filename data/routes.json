@@ -1,0 +1,24 @@
+[
+  {
+    "id": "route_001",
+    "name": "地中海豪华游",
+    "description": "探索地中海沿岸城市，包括罗马、雅典和巴塞罗那。",
+    "duration": "7天",
+    "departure_port": "罗马",
+    "arrival_port": "巴塞罗那",
+    "price_range": "5000-10000元",
+    "keywords": ["地中海", "豪华", "航线"],
+    "last_update": "2026-03-13"
+  },
+  {
+    "id": "route_002",
+    "name": "加勒比海冒险",
+    "description": "体验加勒比海的美丽岛屿和水上活动。",
+    "duration": "10天",
+    "departure_port": "迈阿密",
+    "arrival_port": "迈阿密",
+    "price_range": "8000-15000元",
+    "keywords": ["加勒比", "冒险"],
+    "last_update": "2026-03-13"
+  }
+]
